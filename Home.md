@@ -1,0 +1,1 @@
+scikit-learn contains is pretty vast amount of algorithms that the library. For any additional help when doing the assessment for the data set [scikit-learn machine learning map](http://scikit-learn.org/stable/tutorial/machine_learning_map/) will be hany.
